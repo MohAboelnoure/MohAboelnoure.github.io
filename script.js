@@ -1,12 +1,13 @@
 /* ---- Edit these two links ---- */
 const LINKS = {
-  scholar: "https://scholar.google.com/",   // replace with your Google Scholar profile URL
+  scholar: "https://scholar.google.com/citations?user=x1N6QhsAAAAJ",
   linkedin: "https://www.linkedin.com/in/moh-aboelnour-06158b140/"
 };
 
 /* ---- Publications (from CV) ---- */
 const ME = "Aboelnour";
 const PUBS = [
+  {y:2027,t:"Comparing how cover crops and nitrogen fertilizer reduction influence nitrate export from an agricultural Great Lakes watershed",a:"Aboelnour, M. A., Tank, J. L., Royer, T. V., & Bolster, D.",j:"Journal of Environmental Management, 421, 131524",doi:"10.1016/j.jenvman.2026.131524",first:1},
   {y:2026,t:"Quantifying the Impact of Winter Cover Crops on Sediment Export in Small Agricultural Watersheds and Beyond",a:"Pruitt, A. N., Tank, J. L., Speir, S. L., Mahl, U. H., Aboelnour, M., Vincent, A. E., & Royer, T. V.",j:"Environmental Management, 76(8), 259",doi:"10.1007/s00267-026-02578-y"},
   {y:2026,t:"Urban emissions and expansion intensify extreme precipitation and flood susceptibility in Texas",a:"Moraglia, G., Aboelnour, M., & Crippa, P.",j:"npj Natural Hazards",doi:"10.1038/s44304-026-00210-x"},
   {y:2026,t:"Mapping tomorrow’s flood: a probabilistic, equity-centered risk assessment for the Indianapolis metropolitan area",a:"Aboelnour, M. A., & Bolster, D.",j:"Natural Hazards, 122(7), 299",doi:"10.1007/s11069-026-08064-2",first:1},
